@@ -1,0 +1,2 @@
+install go https://go.dev/dl/
+add path to your system variable
